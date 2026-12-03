@@ -13,25 +13,19 @@ body {
 
 /* buttons */
 .btn {
-  border: none;
-  border-radius: 3px;
-  font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
 }
 
 .btn-dark {
     transition: background-color 0.15s ease, color 0.15s ease;
-    -webkit-transition: background-color 0.15s ease, color 0.15s ease;
-    -moz-transition: background-color 0.15s ease, color 0.15s ease;
-    -o-transition: background-color 0.15s ease, color 0.15s ease;
     color: #fff;
     background-color: rgba(0,0,0,0.4);
 }
 
 .btn-dark.btn-resume {
     transition: background-color 0.3s ease, color 0.3s ease;
-    -webkit-transition: background-color 0.3s ease, color 0.3s ease;
-    -moz-transition: background-color 0.3s ease, color 0.3s ease;
-    -o-transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .btn-dark.btn-resume:hover,
@@ -50,9 +44,6 @@ body {
 
 .btn-light {
     transition: background-color 0.15s ease;
-    -webkit-transition: background-color 0.15s ease;
-    -moz-transition: background-color 0.15s ease;
-    -o-transition: background-color 0.15s ease;
     color: #333;
     background-color: rgb(255,255,255);
 }
@@ -83,16 +74,10 @@ hr.small {
     transform: translateX(250px);
     overflow-y: auto;
     background: #222;
-    -webkit-transition: all 0.4s ease 0s;
-    -moz-transition: all 0.4s ease 0s;
-    -ms-transition: all 0.4s ease 0s;
-    -o-transition: all 0.4s ease 0s;
     transition: all 0.4s ease 0s;
 }
 
 .sidebar-nav {
-    position: absolute;
-    top: 0;
     width: 250px;
     margin: 0;
     padding: 0;
@@ -150,11 +135,6 @@ hr.small {
 #sidebar-wrapper.active {
     right: 250px;
     width: 250px;
-    -webkit-transition: all 0.4s ease 0s;
-    -moz-transition: all 0.4s ease 0s;
-    -ms-transition: all 0.4s ease 0s;
-    -o-transition: all 0.4s ease 0s;
-    transition: all 0.4s ease 0s;
 }
 
 .toggle {
@@ -167,7 +147,7 @@ hr.small {
     grid-gap: 15px;
     justify-content: center;
     align-content: center;
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     position: relative;
 }
@@ -198,8 +178,8 @@ hr.small {
 }
 
 hr.about-hr {
-  margin: auto;
-  width: 80%;
+    margin: auto;
+    width: 80%;
 }
 
 /* portfolio */
@@ -237,9 +217,6 @@ footer {
 
 ul.icon-list li a i {
     transition: color 0.3s ease;
-    -webkit-transition: color 0.3s ease;
-    -moz-transition: color 0.3s ease;
-    -o-transition: color 0.3s ease;
     color: #434343;
 }
 
@@ -268,50 +245,51 @@ ul.contact-list li a {
 /* mountain animation */
 /* ------------------ */
 .mountain-container {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  overflow-x: hidden;
-  z-index: 0;
-  background-color: #f2f2f2;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    overflow-x: hidden;
+    z-index: 0;
+    background-color: #f2f2f2;
 }
 
 .mountain-container > .mountain {
-  width: 800vh;
-  height: 100vh;
-  position: absolute;
-  background-repeat: repeat-x;
-  background-position: bottom;
-  background-attachment: scroll;
-  background-size: auto;
+    width: 800vh;
+    height: 100vh;
+    position: absolute;
+    background-repeat: repeat-x;
+    background-position: bottom;
+    background-attachment: scroll;
+    background-size: auto;
+    animation: marquee 40s linear infinite;
 }
 
-.layer-01 {
-  animation: marquee 40s linear infinite;
-  background-image: url(../img/mountain/4x/01-4x.svg);
+/* same specificity as the rule above, so these durations override it */
+.mountain-container > .layer-01 {
+    background-image: url(../img/mountain/4x/01-4x.svg);
 }
-.layer-02 {
-  animation: marquee 35s linear infinite;
-  background-image: url(../img/mountain/4x/02-4x.svg);
+.mountain-container > .layer-02 {
+    animation-duration: 35s;
+    background-image: url(../img/mountain/4x/02-4x.svg);
 }
-.layer-03 {
-  animation: marquee 30s linear infinite;
-  background-image: url(../img/mountain/4x/03-4x.svg);
+.mountain-container > .layer-03 {
+    animation-duration: 30s;
+    background-image: url(../img/mountain/4x/03-4x.svg);
 }
-.layer-04 {
-  animation: marquee 25s linear infinite;
-  background-image: url(../img/mountain/4x/04-4x.svg);
+.mountain-container > .layer-04 {
+    animation-duration: 25s;
+    background-image: url(../img/mountain/4x/04-4x.svg);
 }
-.layer-05 {
-  animation: marquee 20s linear infinite;
-  background-image: url(../img/mountain/4x/05-4x.svg);
+.mountain-container > .layer-05 {
+    animation-duration: 20s;
+    background-image: url(../img/mountain/4x/05-4x.svg);
 }
-.layer-06 {
-  animation: marquee 15s linear infinite;
-  background-image: url(../img/mountain/4x/06-4x.svg);
+.mountain-container > .layer-06 {
+    animation-duration: 15s;
+    background-image: url(../img/mountain/4x/06-4x.svg);
 }
 
 @keyframes marquee {
-  0% { right: -400vh; }
-  100% { right: 0; }
+    0% { right: -400vh; }
+    100% { right: 0; }
 }
