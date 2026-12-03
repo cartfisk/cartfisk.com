@@ -261,30 +261,31 @@ ul.contact-list li a {
   background-position: bottom;
   background-attachment: scroll;
   background-size: auto;
+  animation: marquee 40s linear infinite;
 }
 
-.layer-01 {
-  animation: marquee 40s linear infinite;
+/* same specificity as the rule above, so these durations override it */
+.mountain-container > .layer-01 {
   background-image: url(../img/mountain/4x/01-4x.svg);
 }
-.layer-02 {
-  animation: marquee 35s linear infinite;
+.mountain-container > .layer-02 {
+  animation-duration: 35s;
   background-image: url(../img/mountain/4x/02-4x.svg);
 }
-.layer-03 {
-  animation: marquee 30s linear infinite;
+.mountain-container > .layer-03 {
+  animation-duration: 30s;
   background-image: url(../img/mountain/4x/03-4x.svg);
 }
-.layer-04 {
-  animation: marquee 25s linear infinite;
+.mountain-container > .layer-04 {
+  animation-duration: 25s;
   background-image: url(../img/mountain/4x/04-4x.svg);
 }
-.layer-05 {
-  animation: marquee 20s linear infinite;
+.mountain-container > .layer-05 {
+  animation-duration: 20s;
   background-image: url(../img/mountain/4x/05-4x.svg);
 }
-.layer-06 {
-  animation: marquee 15s linear infinite;
+.mountain-container > .layer-06 {
+  animation-duration: 15s;
   background-image: url(../img/mountain/4x/06-4x.svg);
 }
 
